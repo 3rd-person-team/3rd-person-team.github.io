@@ -66,3 +66,5 @@ nav.links a {
 }
 nav.links a span { display: block; color: var(--muted); font-weight: 400; font-size: 0.92rem; }
 footer { margin-top: 48px; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); padding-top: 16px; }
+.lang { float: right; font-size: 0.9rem; margin: 0; }
+.lang a { text-decoration: none; }
